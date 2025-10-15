@@ -1,0 +1,15 @@
+{
+  "frame": {
+    "name": "AI Resume Tailor & Verifier",
+    "version": "next",
+    "iconUrl": "https://ai-resume.basedapp/icon_256x256.png",
+    "splashImageUrl": "https://ai-resume.basedapp/splash_200x200.png",
+    "splashBackgroundColor": "#0A0A0A",
+    "homeUrl": "https://ai-resume.basedapp/home",
+    "webhookUrl": "https://ai-resume.basedapp/api/farcaster-webhook"
+  },
+  "accountAssociation": {
+    "header": "Sign in to AI Resume Tailor & Verifier",
+    "payload": "Associates your Farcaster ID with your professional profile on Base Mini App for verifiable credentials and personalized services."
+  }
+}
