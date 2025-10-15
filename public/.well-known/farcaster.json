@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "AI Resume Tailor & Verifier",
+    "subtitle": "Built with Zara",
+    "description": "AI Resume Tailor & Verifier is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://app-2170fc17-y5f2.vercel.app",
+    "splashImageUrl": "https://app-2170fc17-y5f2.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://app-2170fc17-y5f2.vercel.app/image.png",
+    "tagline": "AI Resume Tailor & Verifier",
+    "screenshotUrls": [
+      "https://app-2170fc17-y5f2.vercel.app/screenshot.png",
+      "https://app-2170fc17-y5f2.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://app-2170fc17-y5f2.vercel.app/api/webhook"
+  }
+}

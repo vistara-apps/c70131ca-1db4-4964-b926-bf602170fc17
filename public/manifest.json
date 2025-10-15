@@ -1,0 +1,14 @@
+{
+  "name": "AI Resume Tailor & Verifier",
+  "description": "AI Resume Tailor & Verifier is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://c70131ca-1db4-4964-b926-bf602170fc17.vercel.app",
+  "properties": {
+    "app": {
+      "name": "AI Resume Tailor & Verifier",
+      "description": "AI Resume Tailor & Verifier is a Base Mini App built with Zara.",
+      "url": "https://c70131ca-1db4-4964-b926-bf602170fc17.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
